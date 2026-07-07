@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Zones d'Intervention" description="Nous intervenons dans toutes les communes de Bruxelles pour vos urgences de plomberie.">
+  <div class="container animate-fade-in" style="padding: 5rem 1.5rem; text-align: center;">
+    <h1 class="section-title">Zones <span>d'Intervention</span></h1>
+    <p style="font-size: 1.25rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem; line-height: 1.6;">
+      Audeco Plomberie est fier de servir l'ensemble de la Région de Bruxelles-Capitale. Notre équipe mobile garantit une intervention rapide où que vous soyez.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; max-width: 900px; margin: 0 auto;">
+      {[
+        "Anderlecht", "Auderghem", "Berchem-Sainte-Agathe", "Bruxelles", "Etterbeek", 
+        "Evere", "Forest", "Ganshoren", "Ixelles", "Jette", 
+        "Koekelberg", "Molenbeek-Saint-Jean", "Saint-Gilles", "Saint-Josse-ten-Noode", "Schaerbeek", 
+        "Uccle", "Watermael-Boitsfort", "Woluwe-Saint-Lambert", "Woluwe-Saint-Pierre"
+      ].map((commune) => (
+        <div class="glass" style="padding: 1.5rem 1rem; border-radius: 8px; transition: transform 0.3s ease;">
+          <span style="font-weight: 500; color: var(--text);">{commune}</span>
+        </div>
+      ))}
+    </div>
+
+    <div style="margin-top: 4rem; padding: 3rem; background: rgba(14, 165, 233, 0.1); border-radius: 16px; border: 1px solid var(--border);">
+      <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Vous êtes en dehors de Bruxelles ?</h3>
+      <p style="color: var(--text-muted); margin-bottom: 2rem;">Nous nous déplaçons également dans la périphérie bruxelloise sur demande.</p>
+      <a href="/contact" class="btn btn-primary">Contactez-nous pour vérifier</a>
+    </div>
+  </div>
+</Layout>

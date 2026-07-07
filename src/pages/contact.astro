@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contact" description="Contactez Audeco pour une urgence ou pour obtenir un devis gratuit pour vos travaux de plomberie.">
+  <div class="container animate-fade-in" style="padding: 5rem 1.5rem;">
+    <h1 class="section-title">Nous <span>Contacter</span></h1>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; max-width: 1000px; margin: 0 auto;">
+      
+      <div>
+        <h2 style="font-size: 1.8rem; margin-bottom: 1.5rem;">Informations Pratiques</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2rem; line-height: 1.6;">
+          Vous avez une urgence ou vous souhaitez planifier des travaux ? N'hésitez pas à nous joindre, notre équipe est à votre disposition.
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(14,165,233,0.1); display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: 1.5rem;">📞</div>
+            <div>
+              <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Téléphone (Urgence 24/7)</h4>
+              <a href="tel:+3221234567" style="color: var(--text-muted); font-weight: 500;">+32 2 123 45 67</a>
+            </div>
+          </div>
+          
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(14,165,233,0.1); display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: 1.5rem;">✉️</div>
+            <div>
+              <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Email</h4>
+              <a href="mailto:contact@audeco.be" style="color: var(--text-muted); font-weight: 500;">contact@audeco.be</a>
+            </div>
+          </div>
+          
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(14,165,233,0.1); display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: 1.5rem;">📍</div>
+            <div>
+              <h4 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Adresse</h4>
+              <span style="color: var(--text-muted);">Avenue Louise 123, 1000 Bruxelles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass" style="padding: 2.5rem;">
+        <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Envoyez-nous un message</h3>
+        <form style="display: flex; flex-direction: column; gap: 1.5rem;" onsubmit="event.preventDefault(); alert('Message envoyé !');">
+          <div>
+            <label for="name" style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">Nom complet</label>
+            <input type="text" id="name" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border); background: rgba(15,23,42,0.5); color: var(--text); outline: none;" />
+          </div>
+          <div>
+            <label for="email" style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">Email</label>
+            <input type="email" id="email" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border); background: rgba(15,23,42,0.5); color: var(--text); outline: none;" />
+          </div>
+          <div>
+            <label for="message" style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">Votre message</label>
+            <textarea id="message" rows="4" required style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border); background: rgba(15,23,42,0.5); color: var(--text); outline: none; resize: vertical;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Envoyer la demande</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</Layout>

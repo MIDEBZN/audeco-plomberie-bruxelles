@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="À Propos de Nous" description="Découvrez l'histoire d'Audeco Plomberie et notre engagement envers nos clients à Bruxelles.">
+  <div class="container animate-fade-in" style="padding: 5rem 1.5rem;">
+    <h1 class="section-title">À <span>Propos</span></h1>
+    
+    <div style="display: flex; flex-direction: column; gap: 4rem; max-width: 900px; margin: 0 auto;">
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+        <div>
+          <h2 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--text);">Notre Histoire</h2>
+          <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1rem;">
+            Fondée en 2010, Audeco est née d'une volonté simple : offrir un service de plomberie transparent, rapide et professionnel à tous les habitants de Bruxelles. Face aux nombreuses arnaques dans le secteur du dépannage d'urgence, nous avons voulu créer une entreprise basée sur la confiance.
+          </p>
+          <p style="color: var(--text-muted); line-height: 1.8;">
+            Aujourd'hui, notre équipe s'est agrandie, mais nos valeurs restent les mêmes. Chaque jour, nous intervenons chez des dizaines de clients pour résoudre leurs problèmes avec efficacité et le sourire.
+          </p>
+        </div>
+        <div class="glass" style="height: 300px; border-radius: 16px; background: linear-gradient(135deg, rgba(30,41,59,0.8), rgba(14,165,233,0.2)); display: flex; align-items: center; justify-content: center;">
+          <span style="font-size: 4rem;">🏢</span>
+        </div>
+      </div>
+
+      <div class="glass" style="padding: 3rem; text-align: center;">
+        <h2 style="font-size: 2rem; margin-bottom: 2rem;">Nos Valeurs</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+          <div>
+            <div style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--secondary);">🔍</div>
+            <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Transparence</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Des devis clairs et détaillés avant chaque intervention. Pas de mauvaises surprises.</p>
+          </div>
+          <div>
+            <div style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--secondary);">⚡</div>
+            <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Réactivité</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Un problème urgent nécessite une solution urgente. Nous sommes là quand vous avez besoin de nous.</p>
+          </div>
+          <div>
+            <div style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--secondary);">⭐</div>
+            <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Qualité</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">L'utilisation de matériaux durables et un travail soigné garanti sur le long terme.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</Layout>

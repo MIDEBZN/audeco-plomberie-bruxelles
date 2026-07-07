@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Plombier d'Urgence">
+  <section class="hero animate-fade-in">
+    <div class="container">
+      <h1>Expert Plombier à <br/><span>Bruxelles</span></h1>
+      <p>Intervention rapide 24/7. Devis gratuit et transparent. Une équipe de professionnels à votre service pour tous vos problèmes de plomberie.</p>
+      <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;">
+        <a href="tel:+3221234567" class="btn btn-primary">Appeler le +32 2 123 45 67</a>
+        <a href="/contact" class="btn" style="background: rgba(255,255,255,0.1); border: 1px solid var(--border);">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding: 5rem 1.5rem;">
+    <h2 class="section-title animate-fade-in delay-1">Nos <span>Services</span></h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+      
+      <div class="glass animate-fade-in delay-1" style="padding: 2rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚰</div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Dépannage Urgence</h3>
+        <p style="color: var(--text-muted); line-height: 1.6;">Fuite d'eau, canalisation bouchée, panne de chauffe-eau. Nous intervenons en moins de 30 minutes à Bruxelles.</p>
+      </div>
+
+      <div class="glass animate-fade-in delay-2" style="padding: 2rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔧</div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Installation</h3>
+        <p style="color: var(--text-muted); line-height: 1.6;">Rénovation de salle de bain, installation de nouveaux équipements sanitaires, robinetterie avec des marques de qualité.</p>
+      </div>
+
+      <div class="glass animate-fade-in delay-3" style="padding: 2rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔥</div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Chauffage</h3>
+        <p style="color: var(--text-muted); line-height: 1.6;">Entretien, réparation et remplacement de chaudières, radiateurs et systèmes de chauffage central.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="background: rgba(14, 165, 233, 0.05); padding: 5rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container" style="text-align: center;">
+      <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Pourquoi Choisir <span style="color: var(--secondary);">Audeco</span> ?</h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem; margin-top: 3rem;">
+        <div>
+          <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">24/7</h4>
+          <p style="color: var(--text-muted);">Disponibilité totale</p>
+        </div>
+        <div>
+          <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">15+</h4>
+          <p style="color: var(--text-muted);">Années d'expérience</p>
+        </div>
+        <div>
+          <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">100%</h4>
+          <p style="color: var(--text-muted);">Clients satisfaits</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
