@@ -5,7 +5,9 @@ const currentPath = pathname.slice(1); // remove the first "/"
 
 <nav class="navbar">
   <div class="container nav-container">
-    <a href="/" class="logo">Audeco.</a>
+    <a href="/" class="logo" style="display: flex; align-items: center;">
+      <img src="/logo.png" alt="Audeco" style="height: 50px; width: auto; border-radius: 8px;" />
+    </a>
     <ul class="nav-links">
       <li><a href="/" class={currentPath === "" ? "active" : ""}>Accueil</a></li>
       <li><a href="/services" class={currentPath === "services" ? "active" : ""}>Services</a></li>
